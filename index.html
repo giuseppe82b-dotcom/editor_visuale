@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor Visuale di Testo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Editor Visuale</h1>
+    <p>Scrivi una riga di testo, poi premi "Nuova Riga" per aggiungerla all'area di lavoro.</p>
+
+    <textarea id="text-input" placeholder="Scrivi qui la tua riga..."></textarea>
+    <button id="new-row-button">Nuova Riga Testo</button>
+
+    <div class="image-controls">
+        <input type="text" id="image-url-input" placeholder="URL immagine (opzionale)">
+        <button id="add-image-button">Aggiungi Immagine</button>
+        <div class="alignment-buttons">
+            <button id="align-left-button" class="alignment-button">Sinistra</button>
+            <button id="align-center-button" class="alignment-button">Centro</button>
+            <button id="align-right-button" class="alignment-button">Destra</button>
+        </div>
+    </div>
+
+    <div id="output-container"></div>
+
+    <button id="print-button">Stampa in PDF</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

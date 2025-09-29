@@ -1,0 +1,180 @@
+body {
+    font-family: sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f4f4f9;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+textarea {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Stile comune per tutti i pulsanti (ad eccezione dei pulsanti di allineamento) */
+button:not(.alignment-button) {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px; /* Spazio tra i pulsanti principali */
+}
+
+/* Stile per il pulsante "Nuova Riga Testo" */
+#new-row-button {
+    background-color: #007bff;
+}
+#new-row-button:hover {
+    background-color: #0056b3;
+}
+
+/* Controlli Immagine */
+.image-controls {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    text-align: center; /* Centra l'input e i pulsanti all'interno */
+}
+
+#image-url-input {
+    width: calc(100% - 22px); /* Larghezza completa meno padding/border */
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#add-image-button {
+    background-color: #ffc107; /* Giallo */
+    color: #333;
+    width: auto; /* Lascia che il pulsante sia largo quanto il testo */
+    display: inline-block; /* Per allinearsi con gli altri pulsanti */
+    padding: 10px 20px;
+    margin-bottom: 10px;
+}
+#add-image-button:hover {
+    background-color: #e0a800;
+}
+
+/* Pulsanti di allineamento */
+.alignment-buttons {
+    margin-top: 10px;
+}
+.alignment-button {
+    background-color: #6c757d; /* Grigio */
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 5px;
+    font-size: 14px;
+    display: inline-block; /* Permette ai pulsanti di stare sulla stessa riga */
+}
+.alignment-button:hover {
+    background-color: #5a6268;
+}
+
+#output-container {
+    border: 2px dashed #ccc;
+    padding: 15px;
+    min-height: 200px;
+    background-color: #fff;
+    margin-top: 20px;
+    /* Proprietà di allineamento verranno aggiunte tramite JS */
+}
+
+/* Classi di allineamento che JS aggiungerà/rimuoverà all'output-container */
+.align-left {
+    text-align: left;
+}
+.align-center {
+    text-align: center;
+}
+.align-right {
+    text-align: right;
+}
+
+
+.word-row {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+.word-row:last-child {
+    border-bottom: none;
+}
+
+.word-box {
+    display: inline-block;
+    border: 1px solid #007bff;
+    padding: 8px;
+    margin: 4px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #e7f3ff;
+    transition: background-color 0.3s, transform 0.2s;
+    vertical-align: top;
+    text-align: center;
+}
+
+.word-box:hover {
+    background-color: #cce5ff;
+    transform: scale(1.05);
+}
+
+.word-box img {
+    max-width: 100px;
+    max-height: 100px;
+    vertical-align: middle;
+    margin-bottom: 5px;
+}
+
+/* NUOVO: Stile per la riga contenente solo un'immagine */
+.image-row {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center; /* Per centrare l'immagine autonoma di default */
+}
+.image-row:last-child {
+    border-bottom: none;
+}
+
+/* NUOVO: Stile per le immagini autonome (a tutta riga) */
+.standalone-image {
+    max-width: 80%; /* Occupa l'80% della larghezza del contenitore */
+    height: auto;
+    display: block; /* Rende l'immagine un blocco per centrarla con margin auto */
+    margin: 0 auto; /* Centra l'immagine orizzontalmente */
+    border: 1px solid #ddd; /* Aggiunge un bordo all'immagine */
+    padding: 5px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2); /* Ombra leggera */
+}
+
+
+#print-button {
+    background-color: #28a745;
+    margin-top: 20px;
+}
+#print-button:hover {
+    background-color: #218838;
+}
